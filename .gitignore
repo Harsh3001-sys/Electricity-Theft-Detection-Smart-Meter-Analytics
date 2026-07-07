@@ -1,0 +1,46 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+lib/
+bin/
+include/
+pyvenv.cfg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment variables and secrets
+.env
+.env.*
+*.key
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Logs
+*.log
+
+# Generated pipeline outputs
+data/model_metrics.json
+data/explainability_results.csv
+data/final_meter_risk.csv
+data/gnn_meter_scores.csv
+data/gnn_top_suspicious_meters.csv
+data/suspicious_meters.csv
+data/suspicious_readings.csv
+data/theft_clusters.csv
+
+# Local admin credentials
+data/admin_logins.json

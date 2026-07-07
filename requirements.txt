@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+streamlit
+plotly
+pyvis
+networkx
+torch
+torch-geometric
+shap
